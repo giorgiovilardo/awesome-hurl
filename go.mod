@@ -1,4 +1,4 @@
-module gohurl
+module awesome_hurl
 
 go 1.24.5
 

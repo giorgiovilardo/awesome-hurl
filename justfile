@@ -37,7 +37,7 @@ asserts_in_depth:
 
 [working-directory: 'hurlfiles']
 assert_on_html:
-    hurl assert_on_html.hurl
+    hurl asserts_on_html.hurl
 
 [working-directory: 'hurlfiles']
 envfile_usage:

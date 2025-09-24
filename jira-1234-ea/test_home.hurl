@@ -2,10 +2,10 @@ GET http://localhost:8000/
 HTTP 200
 [Asserts]
 header "Content-Type" == "text/html"
-xpath "string(/html/head/title)" == "gohurl - API Demo Server"
-xpath "string(//title)" contains "gohurl"
+xpath "string(/html/head/title)" == "Awesome Hurl - API Demo Server"
+xpath "string(//title)" contains "Awesome Hurl"
 xpath "string(//title)" contains "API Demo Server"
-xpath "string(//h1)" == "Welcome to gohurl"
+xpath "string(//h1)" == "Welcome to Awesome Hurl"
 xpath "count(//h1)" == 1
 xpath "string(//h2)" == "Available Endpoints:"
 xpath "count(//h2)" == 1
