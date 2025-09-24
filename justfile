@@ -98,3 +98,8 @@ build-windows-x64: _ensure-bin-dir
 
 clean-bin:
     rm -rf bin/
+
+[working-directory: 'presentation']
+build-presentation:
+    marp presentation.md --theme rose-pine-moon.css
+    marp presentation.md --theme rose-pine-moon.css --allow-local-files --pdf
