@@ -43,7 +43,7 @@ Enter `hurl`.
 
 From https://hurl.dev/ - Hurl is a command line tool that runs HTTP requests defined in a simple plain text format. (...) Hurl can run HTTP requests but can also be used to test HTTP responses.
 
-And that's all. We know plain text is bound to be a critical format in the future, due to pervasive LLM usages, so having everything recorded to a plain text, human readable file could make for a really nice experience...
+And that's all. We write the requests we want to do in a plaintext file with a `.hurl` extension, aka hurlfile. We know plain text is bound to be a critical format in the future, due to pervasive LLM usages, so having everything recorded to a plain text, human readable file could make for a really nice experience...
 
 It's also written in Rust, so it's very fast, is only a single native binary, no dependencies. I like fast software.
 
@@ -87,7 +87,7 @@ echo "GET http://localhost:8000/product" | hurl | jq '.[0]'
 
 ---
 
-## Basic syntax
+## Basic syntax of `.hurl` files
 
 <div class="columns">
 <div>
@@ -269,8 +269,8 @@ GET http://localhost:8000/
 HTTP 200
 [Asserts]
 header "Content-Type" == "text/html"
-xpath "string(/html/head/title)" == "gohurl - API Demo Server"
-xpath "string(//title)" contains "gohurl"
+xpath "string(/html/head/title)" == "Awesome Hurl - API Demo Server"
+xpath "string(//title)" contains "Awesome Hurl"
 xpath "count(//ul/li)" == 9
 xpath "string(//li[1])" contains "GET /product - List all products"
 xpath "string(//a/@href)" == "https://hurl.dev"
