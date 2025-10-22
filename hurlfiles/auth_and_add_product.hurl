@@ -7,9 +7,9 @@ HTTP 200 # try with HTTP 201
 [Captures]
 auth_token: jsonpath "$.token"
 
-# POST http://localhost:8000/reflect
-# authorization: Bearer {{auth_token}}
-# {"token": "{{auth_token}}"}
+POST http://localhost:8000/reflect
+authorization: Bearer {{auth_token}}
+{"token": "{{auth_token}}"}
 
 # POST http://localhost:8000/product
 # {
