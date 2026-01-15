@@ -4,6 +4,17 @@ A demo to help demonstrate [hurl](https://hurl.dev) capabilities.
 
 Relevant command can be found in the `justfile,` with the dir they should be executed from if you don't want to use `just`. You need to build or run the api beforehand, so you need to have Go installed.
 
+## Licenses
+
+The software part of this project is licensed under the MIT license, which is provided in the [SW_LICENSE.md](SW_LICENSE.md) file.
+
+The presentation and the workshop are licensed under licensed under a [Creative Commons Attribution-NonCommercial 4.0 International License][cc-by-nc], which is provided in the [PRESENTATION_LICENSE.md](PRESENTATION_LICENSE.md) file.
+
+[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
+
+[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
+[cc-by-nc-image]: https://licensebuttons.net/l/by-nc/4.0/88x31.png
+
 ## Data structures
 
 ### Product
